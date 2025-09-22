@@ -1,0 +1,40 @@
+.addCommentSection {
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-2);
+  padding: var(--space-small);
+  background-color: var(--color-bg-secondary);
+}
+
+.commentsContainer {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: var(--space-extra-small);
+}
+
+.commentItem {
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-2);
+  padding: var(--space-small);
+  margin-bottom: var(--space-small);
+  background-color: var(--color-bg);
+}
+
+.commentItem:last-child {
+  margin-bottom: 0;
+}
+
+.commentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-extra-small);
+}
+
+.commentHeader > *:first-child {
+  color: var(--color-text-primary);
+}
+
+.commentHeader > *:last-child {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-10);
+}
